@@ -1,2 +1,3 @@
 Welcome to the EasyFSM wiki!
-Read the [https://github.com/dotto59/EasyFSM/wiki/Library-reference](Library reference) page.
+
+Read the [Library Reference](https://github.com/dotto59/EasyFSM/wiki/Library-reference) page.
